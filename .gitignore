@@ -1,5 +1,7 @@
 .env
 venv
+.venv
+.vscode
 *.txt
 *.docx
 *.pdf

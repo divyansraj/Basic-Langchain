@@ -14,8 +14,8 @@ openai
 langchain-anthropic
 
 # Google Gemini (PaLM) Integration
-langchain-google-genai
-google-generativeai
+#langchain-google-genai
+#google-generativeai
 
 # Hugging Face Integration
 langchain-huggingface
